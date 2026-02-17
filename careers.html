@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapido Careers</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="career.css">
+
+
+
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/NewLogo.svg" alt="Rapido Logo">
+
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="safety.css">Safety</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+        <button id="downloadBtn">Download App</button>
+      </ul>
+
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Be a part of our team.</h1>
+      <p>
+        We are so glad you want to join us in exploring a world of endless
+        opportunities at Rapido. Let’s find a spot for you.
+      </p>
+      <button>View Jobs</button>
+    </div>
+    <div class="hero-img">
+      <img class="img1" src="images/career-1.png" alt="">
+      <img class="img2" src="images/career-2.png" alt="">
+    </div>
+  </section>
+
+
+  <section class="section">
+    <h2>Why work with us</h2>
+    <hr class="hr" width="50px">
+    <div class="why">
+      <div class="why-card">
+        <div class="icon"><img src="images/cl-1.png" alt=""></div>
+        <p>We pride ourselves on rewarding great work with great compensation.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon"><img src="images/cl-2.png" alt=""></div>
+        <p>Flexible hours and vacation. Night owls welcome.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon"><img src="images/cl-3.png" alt=""></div>
+        <p>Meet new cultures and enjoy our crew from all over the world.</p>
+      </div>
+    </div>
+
+
+    <div class="slider">
+      <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+
+      <div class="slider-window">
+        <div class="slides">
+          <img src="images/slide1.png">
+          <img src="images/slide2.png">
+          <img src="images/slide3.png">
+          <img src="images/slide4.png">
+
+        </div>
+      </div>
+
+      <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+
+
+    <section class="testimonials">
+      <h2>What our employees say</h2>
+      <hr class="hr" width="45px">
+      <div class="testi-slider">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-2.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  Rapido is fun place to work with the best people in the respective fields. A positive environment
+                  where learning and growth is immense.
+                </p>
+                <h4>Abhishek Agarwal<br><small>Product Analyst</small></h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-3.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  I am an intern here at Rapido Pricing team and so far my journey here is awesome, i am learning
+                  something new here everyday and everyone is...
+                </p>
+                <h4>Jenish<br><small>Senior Product Engineer</small></h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-4.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  Being a part of Rapido has been such a delightful journey. It has been more than a year that I have
+                  been on the ride of rapid growth along with the...
+                </p>
+                <h4>Samarth<br><small>Graphic Designer</small></h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-5.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  "Connecting miles and smiles, that is what working at Rapido feels like. A well knitted community of
+                  innovators and thinkers, who never fail...
+                </p>
+                <h4>Pulkit Sharma<br><small>Technical Support Engineer</small></h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-1.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  Rapido, for me hold's a special place. I was skeptical before joining. But after I joined, the
+                  experience speaks for itself. Hardworking...
+                </p>
+                <h4>Pritha Misthry<br><small>Cluster Manager</small></h4>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi">
+            <div class="testi-card">
+              <div class="avatar"><img src="images/t-6.png" alt=""></div>
+              <div class="testi-content">
+                <p>
+                  Rapido has been Home for me. Pleasant multicultural environment and the enthusiasm which everyone
+                  around carries is infectious. Proud to...
+                </p>
+                <h4>Bhavana Rathi<br><small>ORM Specialist</small></h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="arrow left" onclick="moveTesti(-1)">&#10094;</div>
+        <div class="arrow right" onclick="moveTesti(1)">&#10095;</div>
+      </div>
+
+      <div class="dots">
+        <span class="dot active" onclick="goToTesti(0)"></span>
+        <span class="dot" onclick="goToTesti(1)"></span>
+        <span class="dot" onclick="goToTesti(2)"></span>
+        <span class="dot" onclick="goToTesti(3)"></span>
+        <span class="dot" onclick="goToTesti(4)"></span>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="footer-container">
+
+        <div class="footer-column">
+          <h4>Customer app</h4>
+          <img src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" alt="Google Play">
+          <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Captain app</h4>
+          <img src="https://developer.android.com/images/brand/en_generic_rgb_wo_45.png" alt="Google Play">
+        </div>
+
+
+        <div class="footer-column">
+          <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Safety</li>
+            <li>Careers</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+
+
+        <div class="footer-column">
+          <ul>
+            <li>Customer Terms - Bike Taxi</li>
+            <li>Customer Terms - Cabs and Auto</li>
+            <li>Corporate Affairs</li>
+          </ul>
+        </div>
+
+
+        <div class="footer-column">
+          <ul>
+            <li>Captain Terms - Bike Taxi</li>
+            <li>Captain Terms - Cabs and Auto</li>
+            <li>Blog</li>
+            <li>Press</li>
+          </ul>
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <i class="bx bxl-facebook"></i>
+            <i class="bx bxl-twitter"></i>
+            <i class="bx bxl-linkedin"></i>
+            <i class="bx bxl-instagram"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <p class="copyright">
+        © 2026 Roppen Transportation. All rights reserved.
+      </p>
+    </footer>
+
+
+    <div id="downloadModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+
+        <div class="modal-body">
+          <div class="modal-section">
+            <h2>Captain App Download</h2>
+            <img src="images/d-1.png">
+            <p>Android</p>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="modal-section">
+            <h2>Customer App Download</h2>
+            <img src="images/d-2.png">
+            <p>Android / iOS</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+
+        const modal = document.getElementById("downloadModal");
+        const closeBtn = document.querySelector(".close-btn");
+        const downloadBtn = document.getElementById("downloadBtn");
+
+        if (!downloadBtn || !modal) return;
+
+        downloadBtn.addEventListener("click", () => {
+          modal.style.display = "flex";
+          document.body.style.overflow = "hidden";
+        });
+
+        closeBtn.addEventListener("click", () => {
+          modal.style.display = "none";
+          document.body.style.overflow = "auto";
+        });
+
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+          }
+        });
+      });
+    </script>
+
+
+    <script>
+
+      let index = 0;
+
+      function visibleCount() {
+        return window.innerWidth <= 768 ? 1 : 3;
+      }
+
+      function nextSlide() {
+        const slides = document.querySelector('.slides');
+        const total = slides.children.length;
+        const maxIndex = total - visibleCount();
+
+        if (index < maxIndex) index++;
+        slides.style.transform = `translateX(-${index * (100 / visibleCount())}%)`;
+      }
+
+      function prevSlide() {
+        const slides = document.querySelector('.slides');
+        if (index > 0) index--;
+        slides.style.transform = `translateX(-${index * (100 / visibleCount())}%)`;
+      }
+
+      window.addEventListener('resize', () => {
+        index = 0;
+        document.querySelector('.slides').style.transform = `translateX(0%)`;
+      });
+
+      let testiIndex = 0;
+
+      function moveTesti(dir) {
+        const track = document.getElementById("testiTrack");
+        const cards = track.children.length;
+        const dots = document.querySelectorAll(".dot");
+        const visibleCards = 2;
+
+        const maxIndex = cards - visibleCards;
+
+        testiIndex += dir;
+
+        if (testiIndex < 0) testiIndex = maxIndex;
+        if (testiIndex > maxIndex) testiIndex = 0;
+
+        track.style.transform = `translateX(-${testiIndex * 50}%)`;
+
+        dots.forEach(d => d.classList.remove("active"));
+        dots[testiIndex].classList.add("active");
+      }
+
+
+      function goToTesti(index) {
+        const track = document.getElementById("testiTrack");
+        const dots = document.querySelectorAll(".dot");
+        const cards = track.children.length;
+        const visibleCards = 2;
+        const maxIndex = cards - visibleCards;
+
+        testiIndex = index > maxIndex ? maxIndex : index;
+
+        track.style.transform = `translateX(-${testiIndex * 50}%)`;
+
+        dots.forEach(d => d.classList.remove("active"));
+        dots[testiIndex].classList.add("active");
+      }
+
+      let autoSlide;
+
+
+      function startAutoSlide() {
+        autoSlide = setInterval(() => {
+          moveTesti(1);
+        }, 5000);
+      }
+
+
+      function resetAutoSlide() {
+        clearInterval(autoSlide);
+        startAutoSlide();
+      }
+
+
+      const originalMoveTesti = moveTesti;
+      moveTesti = function (dir) {
+        originalMoveTesti(dir);
+        resetAutoSlide();
+      }
+
+      const originalGoToTesti = goToTesti;
+      goToTesti = function (index) {
+        originalGoToTesti(index);
+        resetAutoSlide();
+      }
+
+
+      startAutoSlide();
+
+    </script>
+
+
+
+</body>
+
+</html>
